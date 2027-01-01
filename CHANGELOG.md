@@ -3,7 +3,7 @@
 All notable changes to the Cimalor modules for Odoo 18.0, 19.0 and 20.0. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow the Odoo Apps Store
 convention `<series>.<major>.<minor>.<patch>`, where the series (`18.0`, `19.0` or `20.0`)
-matches the Odoo version. The same functional version number means the same features in both series.
+matches the Odoo version. The same functional version number means the same features in every series.
 
 ## cimalor_team_todo — Team To-Do
 
