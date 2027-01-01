@@ -9,10 +9,11 @@ root of the branch.
 
 ## Modules
 
-| Module                      | Name                     | What it does                                                                                          |
-| --------------------------- | ------------------------ | ----------------------------------------------------------------------------------------------------- |
-| `cimalor_team_todo`         | Team To-Do               | Shared to-do lists for the whole team: shared stages, one owner per task, no Project app needed       |
-| `cimalor_team_todo_project` | Team To-Do: Project link | Optional companion that links team tasks to real projects. Installs itself when both apps are present |
+| Module                         | Name                     | What it does                                                                                                                                            |
+| ------------------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `cimalor_project_status_board` | Project Status Board     | Know which projects are moving, waiting or on hold, and why: a board of projects by state, with a reason and a follow-up or restart date when one stops |
+| `cimalor_team_todo`            | Team To-Do               | Shared to-do lists for the whole team: shared stages, one owner per task, no Project app needed                                                         |
+| `cimalor_team_todo_project`    | Team To-Do: Project link | Optional companion that links team tasks to real projects. Installs itself when both apps are present                                                   |
 
 ## Installation
 
